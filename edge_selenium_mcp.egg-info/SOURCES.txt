@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+edge_selenium_mcp/__init__.py
+edge_selenium_mcp/__main__.py
+edge_selenium_mcp/core.py
+edge_selenium_mcp/elements.py
+edge_selenium_mcp/page.py
+edge_selenium_mcp/server.py
+edge_selenium_mcp/tabs.py
+edge_selenium_mcp.egg-info/PKG-INFO
+edge_selenium_mcp.egg-info/SOURCES.txt
+edge_selenium_mcp.egg-info/dependency_links.txt
+edge_selenium_mcp.egg-info/entry_points.txt
+edge_selenium_mcp.egg-info/requires.txt
+edge_selenium_mcp.egg-info/top_level.txt

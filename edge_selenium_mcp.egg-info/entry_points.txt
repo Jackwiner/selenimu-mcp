@@ -1,0 +1,2 @@
+[console_scripts]
+edge-selenium-mcp = edge_selenium_mcp.server:main
